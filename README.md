@@ -1,22 +1,24 @@
-# 🎙️ FinAssist AI – Multi-Agent Financial Voice Assistant
+# 🎙️ FinAssist AI — Multi-Agent Financial Voice Assistant
 
-> A production-grade **Agentic AI** platform that combines **Voice AI, Google Gemini, LangGraph, Memory, and Multi-Agent Workflows** to deliver intelligent financial assistance through natural voice conversations.
+> A production-grade, multi-agent financial voice assistant built **from scratch** using **Groq API, LangGraph, LangChain, React, Node.js, and FastAPI**.
 
-![License](https://img.shields.io/badge/License-MIT-yellow)
-![Node.js](https://img.shields.io/badge/Node.js-18+-339933)
-![React](https://img.shields.io/badge/React-18-61DAFB)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agentic%20AI-purple)
-![Google Gemini](https://img.shields.io/badge/Google-Gemini-blue)
+![License](https://img.shields.io/badge/License-MIT-blue)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-orange)
+![Groq](https://img.shields.io/badge/Groq-LLM_API-red)
 
 ---
 
 # 🚀 Overview
 
-FinAssist AI is an end-to-end **AI Voice Assistant** designed for intelligent financial planning.
+FinAssist AI is a **production-grade AI-powered financial voice assistant** that combines **Voice AI, Agentic AI, Multi-Agent Systems, and Financial Intelligence** to deliver personalized financial guidance through natural conversations.
 
-Unlike traditional chatbots, FinAssist uses **multiple AI agents** that collaborate to understand user intent, retrieve memory, perform financial analysis, invoke tools, and generate personalized recommendations.
+Unlike traditional chatbots, FinAssist was **built from scratch** with a custom voice pipeline, intelligent agent orchestration, conversation memory, and financial reasoning capabilities.
 
-The platform supports both **text** and **voice interactions** through an intelligent orchestration layer.
+The assistant supports both **voice and text interactions**, intelligently routing user requests to specialized AI agents that collaborate to generate accurate financial recommendations.
+
+To benchmark the performance of the system against an industry-standard Voice AI platform, **Vapi AI** was integrated only for **phone-call comparison**. The complete assistant—including workflows, orchestration, memory, and backend—was independently developed.
 
 ---
 
@@ -25,36 +27,41 @@ The platform supports both **text** and **voice interactions** through an intell
 ## 🎙️ Voice AI
 
 - Real-time Speech-to-Text (STT)
-- AI-powered voice conversations
 - Text-to-Speech (TTS)
-- Low-latency responses
-- Natural conversational flow
+- Natural Voice Conversations
+- Low-Latency Responses
+- Voice Streaming
+- Context-Aware Conversations
 
 ---
 
-## 🤖 Multi-Agent System
+## 🤖 Multi-Agent Architecture
 
-- Memory Agent
-- Banking Agent
-- Budget Agent
-- Loan Agent
-- Investment Agent
-- Insurance Agent
-- Goal Planning Agent
-- Financial Health Agent
-- Planner Agent
-- Multi-Agent Orchestrator
+Specialized AI agents collaborate to solve financial tasks.
+
+- 🧠 Memory Agent
+- 💳 Banking Agent
+- 💰 Budget Agent
+- 🏦 Loan Agent
+- 📈 Investment Agent
+- 🛡 Insurance Agent
+- 🎯 Goal Planning Agent
+- ❤️ Financial Health Agent
+- 📅 Financial Planner Agent
+- ⚙️ Multi-Agent Orchestrator
 
 ---
 
 ## 🧠 Agentic AI
 
 - LangGraph Stateful Workflows
+- LangChain
 - Intelligent Agent Routing
 - Tool Calling
 - Conversation Memory
 - Prompt Engineering
 - Context Management
+- Multi-Agent Collaboration
 
 ---
 
@@ -65,77 +72,69 @@ The platform supports both **text** and **voice interactions** through an intell
 - SIP Calculator
 - Fixed Deposit Calculator
 - Loan Eligibility Checker
+- Savings Prediction
 - Financial Health Score
 - Goal Planning
-- Savings Prediction
+- Investment Recommendations
 
 ---
 
 ## ⚡ Backend Engineering
 
 - REST APIs
-- Modular Architecture
-- FastAPI Integration
 - Express.js Backend
-- External API Integration
-- Secure Middleware
+- FastAPI Services
+- Modular Architecture
+- Secure API Layer
+- External Tool Integration
 
 ---
 
-# 🏗 Architecture
+# 🏗 System Architecture
 
 ```text
-                  User
+                     User
 
-                    │
+               Voice / Text Input
 
-      Voice / Text Input
+                       │
 
-                    │
+             Speech-to-Text (STT)
 
-       Speech-to-Text (STT)
+                       │
 
-                    │
+              Intent Detection
 
-          FinAssist Brain
+                       │
 
-                    │
+            LangGraph Orchestrator
 
-            Intent Detection
+        ┌──────────┬──────────┐
+        │          │          │
 
-                    │
-
-          Multi-Agent Router
-
-        ┌─────────┼─────────┐
-        │         │         │
-   Memory      Financial    Tools
+   Memory      Financial      Tools
     Agent        Agents
 
-        └─────────┼─────────┘
+        └──────────┴──────────┘
 
-             LangGraph Workflow
+                 Groq API
 
-                    │
+                     │
 
-             Google Gemini
+          Financial Recommendation
 
-                    │
+                     │
 
-          Financial Response
+            Text-to-Speech (TTS)
 
-                    │
+                     │
 
-      Text-to-Speech (TTS)
-
-                    │
-
-             Voice Output
+               Voice Response
 ```
 
 ---
 
-# 🔄 Agent Workflow
+# 🔄 Workflow
 
 ```text
 User Query
@@ -150,7 +149,7 @@ Intent Detection
 
 ↓
 
-Memory Retrieval
+Conversation Memory
 
 ↓
 
@@ -162,7 +161,7 @@ Tool Execution
 
 ↓
 
-LLM Reasoning
+Groq LLM Reasoning
 
 ↓
 
@@ -175,26 +174,62 @@ Voice Response
 
 ---
 
+# ⚖️ Comparison with Vapi AI
+
+FinAssist AI was benchmarked against **Vapi AI** using identical financial prompts and conversational workflows.
+
+| Feature | FinAssist AI | Vapi AI |
+|----------|--------------|----------|
+| Custom Voice Pipeline | ✅ Yes | Managed |
+| Multi-Agent Workflows | ✅ LangGraph | Limited |
+| Conversation Memory | ✅ Yes | ✅ Yes |
+| Tool Calling | ✅ Yes | ✅ Yes |
+| Financial Agents | ✅ Yes | Custom Required |
+| Backend Control | ✅ Full | Limited |
+| REST APIs | ✅ Yes | Limited |
+| Prompt Engineering | ✅ Full Control | Partial |
+| Phone Call Support | Optional | ✅ Native |
+| LLM | Groq API | Configurable |
+
+### Results
+
+- Comparable conversational quality
+- Similar response latency
+- Accurate tool execution
+- Similar reasoning capability
+- Greater flexibility through custom workflows
+- Complete ownership of backend architecture
+
+---
+
 # 🛠 Tech Stack
 
-## AI
+## AI & LLM
 
-- Google Gemini
+- Groq API
 - LangGraph
 - LangChain
 - Prompt Engineering
+
+---
 
 ## Voice AI
 
 - Speech-to-Text
 - Text-to-Speech
-- Voice Agent Integration
+- Custom Voice Pipeline
+- Voice Streaming
+- Vapi AI (Phone Call Comparison)
+
+---
 
 ## Frontend
 
 - React
 - Vite
 - Tailwind CSS
+
+---
 
 ## Backend
 
@@ -203,127 +238,146 @@ Voice Response
 - FastAPI
 - REST APIs
 
-## Database / Storage
+---
+
+## Database / Memory
 
 - Conversation Memory
-- User Memory Store
+- User Session Storage
 
 ---
 
 # 📂 Project Structure
 
-```
+```text
 FinAssist-AI/
 
 ├── frontend/
-│   ├── React
-│   ├── Components
-│   ├── Chat UI
-│   ├── Memory Panel
-│   └── Dashboard
+│   ├── components/
+│   ├── pages/
+│   ├── dashboard/
+│   ├── chat/
+│   ├── voice/
+│   └── hooks/
 
 ├── backend/
-│   ├── Agents
-│   ├── Controllers
-│   ├── Services
-│   ├── Routes
-│   ├── Workflows
-│   └── Tools
+│   ├── agents/
+│   ├── workflows/
+│   ├── controllers/
+│   ├── services/
+│   ├── routes/
+│   ├── tools/
+│   ├── middleware/
+│   └── utils/
 
-└── README.md
+├── docs/
+
+├── README.md
+
+└── package.json
 ```
+
+---
+
+# 💬 Example Queries
+
+> My monthly income is ₹80,000 and my expenses are ₹35,000. How much can I save?
+
+> Can I afford a ₹20 lakh home loan?
+
+> Suggest an SIP investment plan.
+
+> Calculate my EMI.
+
+> What is my financial health score?
+
+> Help me build a retirement plan.
+
+> Which investment option is better for my goals?
 
 ---
 
 # 🚀 Key Highlights
 
-✅ Voice AI Integration
-
-✅ Multi-Agent Architecture
-
-✅ LangGraph Workflows
-
-✅ Conversation Memory
-
-✅ Financial Intelligence
-
-✅ Tool Calling
-
-✅ REST APIs
-
-✅ Production-ready Backend
-
-✅ Modern React Frontend
+- ✅ Built Custom Voice Assistant from Scratch
+- ✅ Multi-Agent Financial AI
+- ✅ LangGraph Workflows
+- ✅ Groq API Integration
+- ✅ Conversation Memory
+- ✅ Financial Tool Calling
+- ✅ React Dashboard
+- ✅ Express + FastAPI Backend
+- ✅ REST API Architecture
+- ✅ Production-Ready Project
+- ✅ Compared Against Vapi AI
 
 ---
 
 # 📸 Screenshots
 
-> Add screenshots here
+Add screenshots here.
 
-- Home Page
-- Chat Interface
-- Voice Assistant
-- Memory Dashboard
-- Agent Timeline
+- 🏠 Home Page <img width="1901" height="910" alt="image" src="https://github.com/user-attachments/assets/bb61e356-7251-4a15-94eb-cf993b65ed97" />
 
----
+- 💬 Chat Interface <img width="1905" height="912" alt="image" src="https://github.com/user-attachments/assets/74e41192-f883-423d-bc0d-82618388838b" />
 
-# 🧪 Example Queries
+- 📞 Vapi Phone Call Demo  <img width="1901" height="907" alt="image" src="https://github.com/user-attachments/assets/65d96247-727e-4dd5-8283-70822fbc7ee4" />
 
-```
-My income is ₹80,000 and my expenses are ₹35,000.
-```
-
-```
-How much can I save every month?
-```
-
-```
-Can I afford a ₹10 lakh home loan?
-```
-
-```
-Plan my investments.
-```
-
-```
-What is my financial health score?
-```
-
-```
-Give me a complete financial plan.
-```
 
 ---
 
 # 🎯 Learning Outcomes
 
-This project demonstrates experience with:
+This project demonstrates practical experience with:
 
 - Agentic AI
 - Voice AI
 - Multi-Agent Systems
 - LangGraph
-- LLM Orchestration
+- LangChain
+- Groq API
 - Backend Engineering
-- API Design
+- REST API Design
 - AI System Architecture
+- Conversation Memory
+- Tool Calling
+- Production AI Deployment
+
+---
+
+# 🔮 Future Improvements
+
+- Authentication & User Profiles
+- RAG-based Financial Knowledge Base
+- Real-Time Market Data Integration
+- Investment Portfolio Tracking
+- Expense Categorization
+- WhatsApp Integration
+- Mobile Application
+- Multilingual Voice Support
+- Streaming Voice Conversations
+- MCP (Model Context Protocol) Integration
 
 ---
 
 # 👨‍💻 Author
 
-**Venkata Naveen Tummala**
+## Venkata Naveen Tummala
 
-AI Engineer • Agentic AI • Machine Learning • Backend Development
+**AI Engineer | Agentic AI | Multi-Agent Systems | Machine Learning | Backend Development**
 
-GitHub: https://github.com/venkatanaveen2078909-rgb
+### GitHub
 
-LinkedIn: https://linkedin.com/in/venkata-naveen-tummala-139869379
+https://github.com/venkatanaveen2078909-rgb
+
+### LinkedIn
+
+https://linkedin.com/in/venkata-naveen-tummala-139869379
 
 ---
 
 # ⭐ Support
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
+
+Your support motivates me to build more open-source AI systems and share production-grade Agentic AI projects with the community.
